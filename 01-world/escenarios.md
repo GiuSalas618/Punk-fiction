@@ -1,6 +1,6 @@
 # Escenarios
 
-Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas explicadas en la [ficha del libro](../00-project/ficha-del-libro.md). Las reglas del mundo futuro están desarrolladas en [adaptación oceánica y sociedad](adaptacion-oceanica-y-sociedad.md) y el alga y el bar en [memorias de las ruinas](memorias-ruinas-alga-y-bar.md); aquí solo se ordenan los lugares.
+Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corregidas tras la [revisión adversarial](../05-revisions/revision-adversarial-fichas.md). Marcas explicadas en la [ficha del libro](../00-project/ficha-del-libro.md). Las reglas del mundo futuro están desarrolladas en [adaptación oceánica y sociedad](adaptacion-oceanica-y-sociedad.md) y el alga y el bar en [memorias de las ruinas](memorias-ruinas-alga-y-bar.md); aquí solo se ordenan los lugares.
 
 ## Mapa
 
@@ -22,14 +22,15 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 - **[Autor]** El Uber está caro. El sueldo no alcanza. Al salir del bar se teme por el reloj.
 - **[Autor]** Las noticias entran de a poco: los hallazgos sobre el clima y el aumento del agua en Nueva York, California y Holanda. Después se vuelven más inquietantes a la vez que empeoran el calor y las condiciones de vida.
 - **[Autor]** Escalada: preocupación, histeria colectiva, protestas con muertes, atentados contra empresas tecnológicas, procesos de destitución.
-- **[Autor]** Los cariocas bromean con que ahora viven en «Mar de Janeiro».
+- **[Autor]** Cuando el mar comienza a inundar la ciudad, los cariocas bromean con que ahora viven en «Mar de Janeiro».
 - **[Propuesta]** ChatGPT: la noticia puede entrar por una televisión que casi nadie atiende.
 
 ### El bar
 
 - **[Autor]** Bar carioca. Seco, es el lugar de las discusiones sobre política, fútbol e IA.
 - **[Autor]** En la catástrofe se llena de agua salada. Hay una barra, una televisión donde Trump habla de la inundación en Nueva York, cachaça, whisky caro mezclado con vodka. El barman no está.
-- **[Autor]** Siglos después es una de las ruinas donde el alga permite percibir el pasado, y donde aparece el cráneo.
+- **[Autor]** Como premisa exploratoria: siglos después sería una de las ruinas donde un alga provoca percepciones del pasado.
+- **[Autor]** En la escena dictada el cráneo aparece «en esas viejas ruinas». Que sean las del bar es la lectura natural del montaje; no está dicho expresamente.
 - **[Abierto]** Nombre del bar, barrio, quién lo atiende.
 
 ### El restaurante de Copacabana
@@ -39,8 +40,8 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 
 ### La favela
 
-- **[Autor]** Territorio del traficante.
-- **[Propuesta]** ChatGPT: contiene vidas distintas de la del traficante.
+- **[Autor]** De allí es el traficante.
+- **[Propuesta]** ChatGPT: contiene vidas distintas de la del traficante. Hoy la ficha de la favela no tiene nada más; es un hueco, no una decisión.
 - **[Abierto]** Cuál es. Mejor inventarla que atribuir estos hechos a una favela real.
 
 ### Donde el niño limpia carros
@@ -68,6 +69,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 
 - **[Autor]** Casas humildes de poblaciones arraigadas en la región desde hace milenios.
 - **[Autor]** El agua viene de una laguna sagrada.
+- **[Autor]** Las noticias llegan por un primo que vive en la ciudad.
 - **[Autor]** Huele a la tierra mojada de afuera y a una menta natural. No huele a caro; huele a realidad.
 - **[Autor]** Se come papa, queso derretido y choclo hervido con anís, en platos de metal enlozado.
 - **[Autor]** Se habla quechua y un español de deferencia tímida.
@@ -90,7 +92,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 
 ### Por verificar
 
-- **[Verificar]** Organización real de una comunidad campesina; trato de una laguna sagrada y si se entuba agua de ella; altura hasta donde se cultiva papa; que la zona hable quechua; vocabulario local («trocha», «posta», «lliclla», «choclo», «enlozado»).
+- **[Verificar]** Organización real de una comunidad campesina y qué exige la ley para disponer de tierras comunales; trato de una laguna sagrada y si se entuba agua de ella; altura hasta donde se cultiva papa y si a esa altura hay choclo; si un muchacho carga con lliclla; si la menta del cuarto sería muña; vocabulario local («trocha», «posta», «choclo», «enlozado», «cámara de llanta» o «jebe»). Detalle en la revisión adversarial.
 
 ---
 
@@ -99,6 +101,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 ### La ciudad
 
 - **[Autor]** Río sumergido. El Cristo es lo único de la ciudad que sobresale del agua.
+- **[Verificar]** En el Río real hay cerros más altos que el Corcovado, y el deshielo total del planeta no alcanza esa altura. El mundo de la novela necesita su propia causa del agua o admitir otras cumbres; decisión del autor.
 - **[Autor]** Al atardecer los habitantes emergen para contemplarlo.
 - **[Autor]** El nombre nació como broma de los cariocas y se oficializó décadas después.
 - **[Autor]** Nadie sabe cuánto tiempo pasó desde la inundación.
@@ -113,29 +116,32 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 ### Las ruinas y los templos
 
 - **[Autor]** La mujer visita templos buscando la sabiduría del pasado.
-- **[Autor]** En determinadas ruinas, un alga permite percibir el pasado. Una de ellas es el antiguo bar.
+- **[Autor]** Como premisa exploratoria: en determinadas ruinas, un alga provocaría percepciones del pasado. Una de ellas sería el antiguo bar.
 - **[Abierto]** Qué son los templos: edificios del siglo XXI, construcciones posteriores, o lugares que ese mundo trata como sagrados.
 - **[Abierto]** Qué une el alga con una ruina determinada.
 
 ### Por verificar
 
-- **[Verificar]** Cuánto se conserva un cráneo bajo agua de mar. Condiciona qué plazo es verosímil.
+- **[Verificar]** Cuánto se conserva un cráneo bajo agua de mar. Según la revisión adversarial, al descubierto dura décadas o pocos siglos; enterrado en sedimento puede durar mucho más.
 
 ---
 
 ## Lejos
 
 - **[Autor]** Nueva York, California y Holanda llegan como noticias del agua. Son lugares de distinta escala; no llamarlos a todos ciudades.
-- **[Autor]** Las ciudades estadounidenses que se llenan de agua llegan a la comunidad por el video de un primo.
+- **[Autor]** Las ciudades estadounidenses que se llenan de agua llegan a la comunidad por un primo que lo cuenta. **[Borrador]** Manda un video.
 - **[Autor]** Posibles procedencias de visitantes en el futuro: las montañas del Tíbet o del Perú, y Nueva York.
 
 ## La línea del tiempo, en lo que se sabe
 
-1. **[Autor]** Río de hoy, verano caliente. Erik ya está comprando en Perú.
-2. **[Autor]** Las noticias escalan. Empieza la broma de «Mar de Janeiro».
+Los hechos son del autor. El orden entre algunos de ellos no lo ha fijado.
+
+1. **[Autor]** Río de hoy, verano caliente; las noticias entran de a poco y escalan.
+2. **[Autor]** El mar comienza a inundar Río. Empieza la broma de «Mar de Janeiro».
 3. **[Autor]** Gran catástrofe: muere gran parte de la humanidad. El bar se inunda.
-4. **[Autor]** Décadas después se oficializa «Mar de Janeiro do Cristo».
+4. **[Autor]** Décadas después de la broma se oficializa «Mar de Janeiro do Cristo».
 5. **[Autor]** Siglos de adaptación. La tierra emergida casi desaparece.
 6. **[Autor]** El presente futuro: unos quinientos años después, o mil, o dos mil.
 
-**[Abierto]** Los puntos 2 a 4 no encajan solos. Si la catástrofe mata a gran parte de la humanidad cerca del final del libro, falta decidir quién queda en Río para bromear con el nombre y oficializarlo décadas después, y cómo conviven una subida gradual con una catástrofe final.
+- **[Abierto]** En qué momento de esta línea compra Erik las montañas y llega a la comunidad.
+- **[Abierto]** Los puntos 2 a 4 no encajan solos. Si la catástrofe mata a gran parte de la humanidad cerca del final del libro, falta decidir quién queda en Río para oficializar el nombre décadas después, y cómo conviven una subida gradual con una catástrofe final.

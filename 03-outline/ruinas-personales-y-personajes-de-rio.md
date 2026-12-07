@@ -167,7 +167,7 @@ Recibidas en la sesión de Fable, al revisar `04-manuscript/escenas-en-desarroll
 
 - Al dirigente de la comunidad no se le llama «presidente» sino **líder**. Su nombre es **Anselmo**.
 - El emprendedor de Silicon Valley «se puede llamar» **Erik**. El autor lo formuló como posibilidad; usarlo mientras no diga otra cosa.
-- La mujer que sirve la comida y la niña (hija de Anselmo) no necesitan nombre.
+- La mujer que sirve la comida y la niña no necesitan nombre. Que la niña sea hija de Anselmo viene del borrador de la escena; el autor no lo ha objetado.
 - El muchacho de la lliclla **no** es hijo de Anselmo. El autor lo admitió primero como posibilidad y lo descartó después, el mismo día. Lleva hierbas para su mamá, que está enferma (corrección del 15 de noviembre).
 - El agua de la comunidad viene de una **laguna sagrada**.
 - La ironía que Erik piensa mientras sostiene el tubo: se está mudando para estar a salvo del agua y está reparando un problema de agua, que viene de una laguna sagrada, en el lugar donde debería estar a salvo.

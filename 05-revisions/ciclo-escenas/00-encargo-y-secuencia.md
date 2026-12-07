@@ -37,6 +37,7 @@ Las prioridades pueden ajustarse si el autor interviene. La sesión especial es 
 
 - Rama compartida: `claude/gallant-archimedes-ycomth`. Leer antes de escribir; commits identificados; sin forzar ni reescribir historia. Main permanece fuera de estas revisiones hasta decisión del autor.
 - Nuevos borradores en `04-manuscript/escenas-en-desarrollo/`. Registro del ciclo en `05-revisions/ciclo-escenas/`.
+- Fichas de trabajo pedidas por el autor el 7 de diciembre de 2026: `00-project/ficha-del-libro.md`, `00-project/canon-confirmado.md`, `02-characters/`, `01-world/escenarios.md` y `03-outline/estructura-del-libro.md`. Pasaron por una revisión adversarial registrada en `05-revisions/revision-adversarial-fichas.md`, que deja objeciones abiertas para el autor. No cuentan como intervención.
 - Cada intervención entrega prosa narrativa sustancial y revisión concreta. Las notas deben ser más breves que la escena; distinguir detalle de ejecución propuesto de canon aprobado.
 - Solo escenas del autor o desarrollos directamente necesarios para ellas. No abrir nuevos ejercicios independientes.
 - Focos, fechas y magnitud numérica de «billones» siguen abiertos. Nombres fijados por el autor el 7 de diciembre de 2026: el dirigente se llama Anselmo y se le dice «líder», no «presidente»; el empresario se puede llamar Erik; la mujer y la niña de la escena de llegada no llevan nombre. Para los demás personajes se pueden usar roles sin inventar nombres.

@@ -1,6 +1,6 @@
 # Ficha del libro
 
-Estado: documento de trabajo redactado por Fable el 7 de diciembre de 2026, a pedido del autor. Reúne lo que ya está en este repositorio; no añade decisiones. Revisado después con tres lecturas adversariales (ver `05-revisions/revision-adversarial-fichas.md`).
+Estado: documento de trabajo redactado por Fable el 7 de diciembre de 2026, a pedido del autor. Ordena lo que ya está en este repositorio y no toma decisiones por el autor; las preguntas de arranque y las plantillas vienen de herramientas de escritura, como se explica al final. Corregido tras tres lecturas adversariales: ver la [revisión adversarial](../05-revisions/revision-adversarial-fichas.md), que también lista las objeciones que quedan para el autor.
 
 ## Cómo leer las fichas
 
@@ -26,18 +26,18 @@ El registro completo de lo confirmado está en [canon-confirmado.md](canon-confi
 | Título | Sin fijar. «Punk Fiction» es el nombre del proyecto y «Mar de Janeiro do Cristo» el de la ciudad. | [Abierto] |
 | Ambición | El autor aspira a un bestseller y quiere personajes memorables. | [Autor] |
 | Lengua final | Pendiente. El trabajo se hace en español. | [Abierto] |
-| Extensión | 80.000–100.000 palabras, 35–45 capítulos de extensión flexible. | [Propuesta] ChatGPT |
-| Posicionamiento | Novela especulativa emocional para adultos, de lectura ágil, apta para clubes de lectura. | [Propuesta] ChatGPT |
+| Extensión | 80.000–100.000 palabras, 35–45 capítulos de extensión flexible. | [Propuesta] de un asistente, en la dirección editorial |
+| Posicionamiento | Novela especulativa emocional para adultos, de lectura ágil, apta para clubes de lectura. Es anterior al traficante y a su violencia gráfica; habría que revisarlo. | [Propuesta] de un asistente, en la dirección editorial |
 
 ## De qué trata
 
-**[Autor]** Tres tiempos que se alternan y confluyen cerca del final:
+**[Autor]** Tres líneas en dos tiempos. Río y la sierra ocurren hoy; la tercera, siglos después. El presente se alterna con el futuro y confluyen cerca del final:
 
 1. **Río de hoy.** Vida festiva y ligera, calor, plata que no alcanza, vergüenzas amorosas. Las noticias sobre el agua entran de a poco y escalan hasta una gran catástrofe en la que muere gran parte de la humanidad.
 2. **La sierra del Perú.** Un emprendedor de Silicon Valley, que sabe lo que viene, compra montañas, corrompe funcionarios y construye una mansión búnker junto a una comunidad que lo cree loco.
-3. **Mar de Janeiro do Cristo.** Siglos después, una sociedad anfibia que vive el amor universal como unidad entre todos los seres. Una de sus habitantes busca en las ruinas cómo ser ella misma sin dejar de pertenecer.
+3. **Mar de Janeiro do Cristo.** Siglos después, una sociedad anfibia que vive el amor universal como unidad entre todos los seres. Un ser espiritualizado busca en las ruinas cómo conservar su individualidad sin dejar de pertenecer.
 
-**[Autor]** Los tiempos se tocan en una escena: durante la catástrofe, un hombre borracho apoya la cabeza en la barra de un bar que se inunda y siente que una mano escamosa lo acaricia; en el futuro, una mujer acaricia un cráneo que acaba de encontrar en esas ruinas.
+**[Autor]** Los dos tiempos se tocan en una escena: durante la catástrofe, un hombre borracho apoya la cabeza en la barra de un bar que se inunda y siente que una mano escamosa lo acaricia; en el futuro, una mujer acaricia un cráneo que acaba de encontrar en esas ruinas.
 
 ## Pregunta dramática y tema
 
@@ -47,7 +47,7 @@ El registro completo de lo confirmado está en [canon-confirmado.md](canon-confi
 - **[Autor]** La desigualdad de información y de capacidad de actuar entre el empresario y la comunidad es central.
 - **[Autor]** Idea por afinar: la vida cotidiana del comienzo merece ser llorada.
 - **[Abierto]** El autor no ha formulado una pregunta dramática para el libro entero.
-- **[Propuesta]** Fable: las tres preguntas que la mujer le hace al cráneo —«¿De quién sería? ¿Qué historias habría vivido? ¿Por qué estaba ahí?»— pueden ser la pregunta del libro. La novela las contesta antes de que ella las haga, y ella nunca recibe la respuesta.
+- **[Propuesta]** ChatGPT: el lector ya conoce la vida del hombre del bar cuando la mujer pregunta por el cráneo «¿De quién sería? ¿Qué historias habría vivido? ¿Por qué estaba ahí?». Esta propuesta choca con la identidad difusa del cráneo que intuye el autor; es la primera objeción de la revisión adversarial.
 
 ## Voz
 
@@ -61,13 +61,13 @@ El registro completo de lo confirmado está en [canon-confirmado.md](canon-confi
 
   > Él todavía estaba explicándole que nunca había hecho algo parecido cuando ella supo qué iba a decir de su matrimonio. Le dejó terminar. A veces cambiaban el orden.
 
-- **[Autor]** En la comunidad andina, el diálogo deja claro quién habla, suena humano y cálido, y los comuneros hablan con deferencia tímida.
+- **[Autor]** En la comunidad andina, el diálogo deja claro quién habla y no se siente frío: se siente humano. Los comuneros hablan con deferencia tímida.
 - Criterios de taller compartidos por ChatGPT y Fable: [guía de voz](guia-de-voz-escenas-del-autor.md).
 
 ## Lector y promesa
 
 - **[Abierto]** El autor no ha descrito a su lector.
-- **[Propuesta]** ChatGPT: lectores de drama familiar y de clubes de lectura, incluso quienes no suelen leer ciencia ficción.
+- **[Propuesta]** De un asistente, en la dirección editorial: lectores de drama familiar y de clubes de lectura, incluso quienes no suelen leer ciencia ficción.
 - **[Propuesta]** La promesa editorial que figura en la [dirección editorial](direccion-editorial-y-encargo-fable-5-2.md) habla de dos comunidades que aprenden a cuidarse. Es anterior a la arquitectura actual (Río de hoy, búnker, confluencia) y habría que reescribirla.
 
 ## Preguntas de arranque que el autor todavía no ha contestado

@@ -1,6 +1,6 @@
 # Personajes — línea Río
 
-Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas explicadas en la [ficha del libro](../00-project/ficha-del-libro.md). De esta línea solo existe escrita la escena del bar y la caricia, en borrador; las escenas de la cocinera y del traficante están encargadas en el [ciclo de escenas](../05-revisions/ciclo-escenas/00-encargo-y-secuencia.md) y todavía no se han escrito.
+Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corregidas tras la [revisión adversarial](../05-revisions/revision-adversarial-fichas.md). Marcas explicadas en la [ficha del libro](../00-project/ficha-del-libro.md). De esta línea solo existe escrita la escena del bar y la caricia, en borrador; las escenas de la cocinera y del traficante están encargadas en el [ciclo de escenas](../05-revisions/ciclo-escenas/00-encargo-y-secuencia.md) y todavía no se han escrito.
 
 **[Autor]** Regla para toda la línea: conocer a las personas antes de conocer sus ruinas. Cada figura tiene una ruina personal anterior al agua.
 
@@ -45,14 +45,15 @@ Estas fichas tienen muchos huecos a propósito. Casi todo lo que se sabe de Río
 
   > Él todavía estaba explicándole que nunca había hecho algo parecido cuando ella supo qué iba a decir de su matrimonio. Le dejó terminar. A veces cambiaban el orden.
 
-- **[Autor]** Reacción del autor al pasaje: rabia y llanto. No añadirle una explicación emocional.
+- **[Autor]** Reacción del autor al pasaje: rabia y llanto.
+- **[Propuesta]** Criterio de taller de ChatGPT y Fable: no añadirle una explicación emocional.
 
 ### Lo que se ve y lo que hay
 
 | | Contenido | Marca |
 | --- | --- | --- |
 | Lo que se ve | Una cocinera de clase media. | [Autor] |
-| Lo que hay | Sabe lo que cada cliente va a decir antes de que termine. | [Autor] |
+| Lo que hay | Sabe lo que cada cliente va a decir antes de que termine. | [Propuesta]: lectura del pasaje aprobado |
 
 ### Propuestas y cautelas
 
@@ -80,16 +81,17 @@ Antes, durante y después de un encuentro, con el pasaje aprobado integrado: int
 
 ### Su ruina
 
-- **[Autor]** Busca un límite que ha dejado de sentir.
+- **[Propuesta]** ChatGPT: busca un límite que ha dejado de sentir. El autor aprobó la pregunta; esta lectura de ella no está confirmada.
 
 ### Propuestas y cautelas
 
 - **[Propuesta]** ChatGPT: las víctimas existen como personas y los actos tienen consecuencias. Ningún afecto aislado lo redime. La favela contiene vidas distintas de la suya.
 - **[Propuesta]** ChatGPT: la crueldad extrema no tiene por qué ser el primer contacto del lector con Río.
-- **[Autor]** Es personaje y premisa ficticios. No atribuir esos actos a personas o bandas reales.
+- **[Propuesta]** ChatGPT: es personaje y premisa ficticios. No atribuir esos actos a personas o bandas reales.
+- **[Abierto]** A quién de los otros personajes le pasa algo por causa del traficante. Sin eso su violencia no tiene consecuencia en el libro.
 - **[Abierto]** La intuición del autor lo incluye entre las identidades posibles del cráneo.
 - **[Abierto]** Nombre, edad, cómo llegó a mandar, qué actos forman la escalada.
-- **[Verificar]** Título e intérprete de la canción antes de citarla en un texto público. La letra no se copia.
+- **[Verificar]** *El Todopoderoso* abre *La Voz* (Fania, 1975), primer disco en solitario de Héctor Lavoe. Es una canción religiosa: que el traficante la oiga como himno a su propio poder tiene que ser deliberado. La letra no se copia.
 
 ### Escena encargada
 
@@ -98,7 +100,8 @@ Secuencia de actos que conduce a la canción y a la pregunta: intervenciones 5 y
 ## El «jefe de jefes»
 
 - **[Autor]** Jefe criminal mexicano que le hizo escuchar *El Todopoderoso* al traficante. El autor lo llama «jefe de jefes».
-- **[Autor]** Personaje ficticio, sin identidad real.
+- **[Autor]** El encargo del ciclo pide construirlo como personaje ficticio, sin identidad real.
+- **[Verificar]** «Jefe de jefes» es también el título de un corrido conocido y un apodo asociado a capos reales. Decidir con el autor si el apodo se mantiene.
 - **[Abierto]** Cómo se conocieron, si aparece en escena o solo en el recuerdo.
 
 ---

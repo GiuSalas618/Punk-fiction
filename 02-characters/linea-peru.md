@@ -1,6 +1,6 @@
 # Personajes — línea Perú
 
-Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas explicadas en la [ficha del libro](../00-project/ficha-del-libro.md). La única escena escrita de esta línea es la [llegada a la comunidad](../04-manuscript/escenas-en-desarrollo/01-llegada-empresario-fable.md), un borrador corregido por el autor.
+Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corregidas tras la [revisión adversarial](../05-revisions/revision-adversarial-fichas.md). Marcas explicadas en la [ficha del libro](../00-project/ficha-del-libro.md). La única escena escrita de esta línea es la [llegada a la comunidad](../04-manuscript/escenas-en-desarrollo/01-llegada-empresario-fable.md), un borrador corregido por el autor.
 
 **[Autor]** Regla para toda la línea: cuando se hable de la comunidad de Anselmo o de la vida de sus pobladores, el lector debe sentir la familiaridad y la comunidad que se sienten al visitar un pueblo andino.
 
@@ -15,6 +15,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 - **[Autor]** La app medía el potencial de ser deseado por el sexo opuesto según las fotografías que el usuario se tomaba durante el día.
 - **[Autor]** Aprendió español con Duolingo.
 - **[Autor]** Alguna vez le hicieron un masaje con menta en un spa para los ricos del valle de San Fernando.
+- **[Verificar]** El valle de San Fernando real es un suburbio de Los Ángeles sin fama de spas de lujo; confirmar con el autor si es el lugar que quiso decir.
 - **[Abierto]** Edad, aspecto, familia, de dónde viene.
 
 ### Qué hace en el libro
@@ -22,7 +23,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 - **[Autor]** Emplea gran parte de su fortuna en comprar enormes extensiones de montaña en Perú. Corrompe a funcionarios para conseguirlo.
 - **[Autor]** Construye una mansión búnker. Contrata trabajadores locales porque son más baratos que los robots y conocen el terreno. Terminada la obra deja de necesitarlos y vive solo dentro.
 - **[Autor]** Se compadece del perro de un niño local y lo compra por 3.000 dólares. El perro es su único vínculo con la vida exterior.
-- **[Autor]** En su primera visita a la comunidad termina sosteniendo un tubo roto en una zanja.
+- **[Borrador]** En su primera visita a la comunidad termina sosteniendo un tubo roto en una zanja. La situación viene del borrador; del autor son la frase del agua helada y la ironía.
 
 ### Lo que se ve y lo que hay
 
@@ -35,13 +36,16 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026. Marcas
 
 ### Dirección aprobada
 
-- **[Autor]** Es extremadamente disciplinado y competente en el problema al que dedicó su década. La desproporción está entre la tarea que lo enriqueció y el poder que eso le da sobre la supervivencia. No hacerlo incapaz para que funcione la sátira.
+El autor aprobó como dirección dramática la antítesis y su desarrollo, sin fijar escenas ni desenlaces. Las formulaciones son de ChatGPT.
+
+- **[Propuesta]** ChatGPT, aprobada como dirección: es extremadamente disciplinado y competente en el problema al que dedicó su década. La desproporción está entre la tarea que lo enriqueció y el poder que eso le da sobre la supervivencia. No hacerlo incapaz para que funcione la sátira.
 - **[Autor]** Es la antítesis de Anselmo: uno dedica su vida a un absurdo y obtiene recursos para sobrevivir y liderar; el otro decide sobre vidas y vive como los demás.
 
 ### Motivos
 
 - **[Autor]** Inmediato: ponerse a salvo del agua.
-- **[Autor]** Con el perro: compasión, y después un vínculo que la compra de la montaña no le dio.
+- **[Autor]** Con el perro: compasión. El perro se vuelve su único vínculo con la vida exterior.
+- **[Propuesta]** ChatGPT: la compra del perro abre un vínculo que la compra de la montaña no consiguió.
 - **[Abierto]** Qué quiere además de sobrevivir. Qué perdió en los diez años de la app.
 
 ### Cómo habla
@@ -62,13 +66,15 @@ Observado en el borrador de la llegada, que el autor corrigió:
 
 ### Arco
 
+- **[Autor]** Aprobó la dirección del perro, el empresario y el niño y pidió desarrollarla; no fijó ninguna de las alternativas que siguen.
 - **[Propuesta]** ChatGPT: puede creer sinceramente que rescató al animal y ayudó a la familia.
-- **[Propuesta]** ChatGPT: decisión culminante posible, no aprobada: seguir al perro hacia el niño durante la emergencia y decidir si abre el refugio.
+- **[Propuesta]** ChatGPT: decisión culminante posible, no aprobada: seguir al perro hacia el niño durante la emergencia y decidir si abre el refugio. Riesgo señalado en la revisión adversarial: que un animal comprado funcione como redención automática.
+- **[Abierto]** Qué quiere Erik que el dinero no pueda comprarle, y quién se le opone.
 - **[Abierto]** Si avisa, oculta o divulga a medias lo que sabe. Callar mientras compra es una responsabilidad distinta de avisar y no ser creído.
 - **[Abierto]** De dónde sale su ventaja informativa.
 - **[Abierto]** Qué vínculo tiene con los futuros visitantes de montaña.
 - **[Abierto]** La intuición del autor lo incluye entre las identidades posibles del cráneo.
-- **[Abierto]** Escala de «billones»; distinguir patrimonio personal de valoración de la empresa antes de usar cifras.
+- **[Abierto]** Escala de «billones»; distinguir patrimonio personal de valoración de la empresa antes de usar cifras. En español un billón es un millón de millones; el *billion* inglés son mil millones.
 
 ---
 
@@ -77,9 +83,10 @@ Observado en el borrador de la llegada, que el autor corrigió:
 ### Perfil
 
 - **[Autor]** Líder de la comunidad. No se le llama «presidente».
-- **[Autor]** Decide sobre vida y muerte de personas, animales y costumbres ancestrales, pero gana, vive y muere como los demás comuneros.
+- **[Autor]** Decide sobre vida y muerte de personas, animales y costumbres ancestrales, pero gana, vive y muere como los demás comuneros. Es la formulación del autor para el contraste con Erik; en una comunidad real las decisiones de ese peso las toma la asamblea.
 - **[Autor]** Habla quechua con el muchacho.
-- **[Autor]** La mujer de la olla podría ser su esposa. La niña es su hija en el borrador.
+- **[Autor]** La mujer de la olla podría ser su esposa.
+- **[Borrador]** La niña es su hija.
 - **[Abierto]** Edad, forma de elección, remuneración, si muere en escena.
 
 ### Carácter
@@ -88,7 +95,7 @@ Observado en el borrador de la llegada, que el autor corrigió:
 - **[Autor]** Además de inocencia, ignorancia: no entiende los contratos, no es tan consciente del valor económico de los recursos de la comunidad, no es manipulador al tratar con la gente.
 - **[Autor]** El castigo que lo cambió: «los de la carretera» tumbaron un cerco y él firmó donde le señalaron, para que constara que no era nada.
 - **[Autor]** Habla con deferencia tímida: «No, jefe. Usted sabe más que nosotros. Aquí nosotros no sabemos muchas cosas».
-- **[Autor]** Puede equivocarse y necesitar información. No convertirlo en sabio infalible.
+- **[Propuesta]** ChatGPT, aprobada como dirección: puede equivocarse y necesitar información. No convertirlo en sabio infalible.
 
 ### Lo que se ve y lo que hay
 
@@ -117,21 +124,25 @@ Observado en el borrador, con el habla aceptada por el autor:
 
 ### Arco
 
+- **[Abierto]** En qué acto suyo se ve la inocencia ya corrompida. En el borrador solo se ve lo que le hicieron; es la objeción 7 de la revisión adversarial.
 - **[Abierto]** Qué le pasa cuando la obra termina y Erik deja de necesitar a los trabajadores.
 - **[Abierto]** Qué hace la comunidad cuando llega la catástrofe.
 - **[Abierto]** Qué vendió exactamente la comunidad y qué compró Erik al Estado o a terceros.
+- **[Verificar]** Para disponer de tierras comunales hace falta acuerdo de la asamblea; Anselmo no puede vender ni ceder paso solo. Ver la revisión adversarial.
 
 ---
 
 ## La comunidad de Anselmo
 
-- **[Autor]** Poblaciones arraigadas en la región desde hace milenios, en casas humildes.
+- **[Autor]** Poblaciones arraigadas en la región desde hace milenios, en casas humildes. La escena ya las muestra con celular y un primo en la ciudad: arraigadas, no fuera del tiempo.
 - **[Autor]** El agua viene de una laguna sagrada.
-- **[Autor]** Las noticias llegan por un primo que vive en la ciudad: ciudades estadounidenses se están llenando de agua. Unos no creen; a otros les cuesta imaginarlo y bromean con inocencia.
+- **[Autor]** Las noticias llegan por un primo que vive en la ciudad, que cuenta que ciudades estadounidenses se están llenando de agua. Unos no creen; a otros les cuesta imaginarlo y bromean con inocencia.
+- **[Borrador]** El primo manda un video que se ve en un teléfono prestado.
 - **[Autor]** Consideran loco a Erik.
 - **[Autor]** Conocen el terreno; por eso él los contrata.
 - **[Borrador]** Hay asamblea, reparto de agua entre casas y animales, una posta a la que hay que bajar a los enfermos, una fiesta que la obra podría interrumpir.
-- **[Verificar]** Cómo funciona de verdad una comunidad campesina: cargo y elección de quien la dirige, asamblea, reparto de agua. Qué trato recibe una laguna sagrada y si se entuba agua de ella. Hasta qué altura da la papa.
+- **[Verificar]** Cómo funciona de verdad una comunidad campesina: cargo y elección de quien la dirige, asamblea, reparto y arreglo del agua. Qué trato recibe una laguna sagrada y si se entuba agua de ella. Hasta qué altura da la papa y dónde se consigue el choclo. Si un muchacho carga con lliclla. La revisión adversarial trae la lista completa y seis preguntas para alguien de una comunidad.
+- **[Abierto]** Qué gesto, pago o prohibición de la propia comunidad muestra que la laguna es sagrada. En el borrador solo lo dicen el abogado y Erik.
 
 ### La esposa, la mujer de la olla
 
@@ -149,7 +160,7 @@ Observado en el borrador, con el habla aceptada por el autor:
 - **[Autor]** No es hijo de Anselmo. Llega con una lliclla cargada con papas de la cosecha, para que el invitado no se quede de hambre, y con hierbas para su mamá, que está enferma.
 - **[Autor]** Habla en quechua con Anselmo; de ese cruce sale «Aquí dicen que usted está loco».
 - **[Borrador]** Es el curioso: pregunta cómo sabe la app, se toma la foto, apunta el teléfono al perro.
-- **[Abierto]** Nombre. Quién es su mamá.
+- **[Abierto]** Nombre. Quién es su mamá; solo se sabe que no es la esposa de Anselmo.
 
 ### El abogado
 
@@ -169,6 +180,7 @@ Observado en el borrador, con el habla aceptada por el autor:
 - **[Autor]** La familia no puede rechazar los 3.000 dólares: dentro de esta historia les permitirían comer bien un año.
 - **[Autor]** El perro escapa del búnker para buscar al niño y vuelve.
 - **[Autor]** Mantener el desacuerdo del niño con la venta, la necesidad familiar, el localizador y el vínculo que el perro conserva. No confundirlo con el niño de once años de Río.
+- **[Autor]** Aprobó la dirección del perro, el empresario y el niño y pidió desarrollarla.
 - **[Propuesta]** ChatGPT: el niño puede tener voluntad, enfado y decisiones distintas de suplicar; la familia puede disentir sobre la venta.
 - **[Abierto]** Si esta familia pertenece a la comunidad de Anselmo.
 - **[Abierto]** Edad y nombre del niño. Quiénes forman la familia.

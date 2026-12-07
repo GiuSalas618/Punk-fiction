@@ -252,7 +252,7 @@ Después leyó con el dedo los papeles que había dejado el doctor. Entendió lo
 
 Repasó lo otro. Le había preguntado al hombre si aquello estaba pasando, y el hombre dijo que sí. Le había preguntado por aquí, y el hombre dijo que estaban altos. Anselmo le creyó.
 
-Lo que no le cuadraba era el cerro. El hombre había pagado sin regatear por un pasto donde ya no da la papa, y en la comunidad nadie entendía que eso valiera plata. Los de la carretera tampoco habían regateado.
+Lo que no le cuadraba era el cerro. El hombre había pagado sin regatear por un pasto donde ya no da la papa, y Anselmo no sabía si eso era mucha plata o poca. Los de la carretera tampoco habían regateado.
 
 No supo qué hacer con eso y lo dejó para la asamblea. Ya había cosas para la asamblea: qué animales bajaban a venderse antes de que se acabara el pasto, y de quién eran; si la obra iba a parar para la fiesta o si este año la fiesta iba a parar por la obra; quién bajaba al viejo hasta la posta si amanecía igual, y con qué gasolina. Lo del hombre lo iba a contar tal como había sido, sin acomodarlo, y que opinaran.
 
@@ -284,7 +284,7 @@ Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá coc
 - El empresario se puede llamar Erik. El narrador lo nombra así; la frase del agua helada conserva «del empresario» porque es dictado literal del autor.
 - La mujer y la niña no necesitan nombre.
 - La mujer de la olla podría ser la esposa de Anselmo, para que el lector tenga la sensación de familiaridad y comunidad que se siente al visitar un pueblo andino. El autor pide que esa sensación esté en la novela cada vez que se hable de la comunidad de Anselmo o de la vida de sus pobladores.
-- El muchacho **no** es hijo de Anselmo. El autor lo consideró primero como posibilidad y después lo descartó, el mismo día, para no enredar a la mamá enferma con la esposa de Anselmo. La mamá enferma es de otra casa.
+- El muchacho **no** es hijo de Anselmo. El autor lo consideró primero como posibilidad y después lo descartó, el mismo día, para no enredar a la mamá enferma con la esposa de Anselmo. Fable deduce de ahí que la mamá enferma es de otra casa; el autor no lo dijo con esas palabras.
 - «Choclo» en lugar de «maíz», con una aclaración de lo que significa en el Perú.
 - «Enlozado» en lugar de «aporcelanado», por ser el uso más común.
 - Anselmo puede calcular, pero siempre dentro de sus limitaciones de inocencia: una inocencia que ha tenido que ir corrompiéndose con el tiempo para no ser castigado por el mundo exterior. Y además de inocencia, ignorancia. La prolongación se reescribió con esa dirección.

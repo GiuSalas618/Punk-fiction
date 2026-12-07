@@ -1,6 +1,6 @@
 # Reparto y relaciones
 
-Estado: índice de trabajo redactado por Fable el 7 de diciembre de 2026. Las marcas ([Autor], [Borrador], [Propuesta], [Abierto], [Verificar]) se explican en la [ficha del libro](../00-project/ficha-del-libro.md).
+Estado: índice de trabajo redactado por Fable el 7 de diciembre de 2026 y corregido tras la [revisión adversarial](../05-revisions/revision-adversarial-fichas.md). Las marcas ([Autor], [Borrador], [Propuesta], [Abierto], [Verificar]) se explican en la [ficha del libro](../00-project/ficha-del-libro.md).
 
 ## Quién es quién
 
@@ -21,7 +21,8 @@ Estado: índice de trabajo redactado por Fable el 7 de diciembre de 2026. Las ma
 | El «jefe de jefes» | Río (México) | ficticio, sin identidad real [Autor] | Autor | [línea Río](linea-rio.md) |
 | El niño de once años | Río | [Abierto] | Autor | [línea Río](linea-rio.md) |
 | El heredero | Río | [Abierto] | Autor | [línea Río](linea-rio.md) |
-| La mujer del futuro | Futuro | [Abierto] | Autor | [línea futuro](linea-futuro.md) |
+| El ser de los templos | Futuro | [Abierto]; género sin definir | Autor | [línea futuro](linea-futuro.md) |
+| La mujer del cráneo (podría ser el mismo ser) | Futuro | [Abierto] | Autor | [línea futuro](linea-futuro.md) |
 
 ## Relaciones
 
@@ -34,7 +35,7 @@ PERÚ
   Erik ──compra el perro por 3.000 dólares───────── la familia del niño
   el perro ──escapa a buscarlo y vuelve──────────── el niño del perro
   Anselmo ──esposa (podría ser)──────────────────── la mujer de la olla
-  Anselmo ──padre────────────────────────────────── la niña
+  Anselmo ·····padre (borrador)···················· la niña
   Anselmo ──habla en quechua, no es su padre─────── el muchacho
   el muchacho ──lleva hierbas────────────────────── su mamá enferma
   la familia del niño ·····¿misma comunidad?······· Anselmo
@@ -49,7 +50,8 @@ RÍO
   la cocinera ·····¿una relación?·················· el hombre del cráneo
 
 ENTRE TIEMPOS
-  la mujer del futuro ──acaricia el cráneo───────── el hombre del bar que se inunda
+  la mujer del cráneo ──acaricia el cráneo───────── el hombre del bar que se inunda
+  la mujer del cráneo ·····¿la misma persona?······ el ser de los templos
   el cráneo ·····¿traficante, heredero, Erik?······ rasgos del hombre del reloj
   Erik ·····¿antepasado?··························· los futuros visitantes de montaña
 ```
@@ -57,12 +59,12 @@ ENTRE TIEMPOS
 ## Reglas de reparto fijadas por el autor
 
 - El niño de once años de Río y el niño del perro en Perú son dos personajes distintos.
-- El «jefe de jefes» es ficticio. No se le asigna identidad real, ni al traficante ni a su banda.
 - La mujer de la olla y la niña no necesitan nombre.
 - La identidad del cráneo es una intuición en evaluación. Ninguna ficha la resuelve.
 
 ## Cautelas de los asistentes, no contradichas por el autor
 
+- El «jefe de jefes», el traficante y su banda son ficticios; no se les asigna identidad real. (Encargo del ciclo y ChatGPT)
 - No vincular al niño de once años con la actividad sexual de la cocinera. (ChatGPT)
 - No hacer que todos compartan parentesco, secreto o causa de muerte. (ChatGPT)
 - No asumir que todos los supervivientes de montaña descienden de millonarios. (ChatGPT)
@@ -72,6 +74,6 @@ ENTRE TIEMPOS
 
 - **[Abierto]** Cuántos puntos de vista sostiene el libro. La propuesta coral obliga a decidirlo y no fija cuatro protagonistas equivalentes.
 - **[Abierto]** Quién es el hombre del reloj respecto de las cuatro figuras de Río.
-- **[Abierto]** Personas del mundo futuro alrededor de la mujer: a quién ama, de quién se aparta, quién la busca.
+- **[Abierto]** Personas del mundo futuro alrededor del ser de los templos: a quién ama, de quién se aparta, quién lo busca.
 - **[Abierto]** Qué personajes de montaña existen en el futuro.
 - **[Abierto]** Nombres para todos los personajes de Río y del futuro.
