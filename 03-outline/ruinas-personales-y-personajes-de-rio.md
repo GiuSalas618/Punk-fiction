@@ -168,11 +168,14 @@ Recibidas en la sesión de Fable, al revisar `04-manuscript/escenas-en-desarroll
 - Al dirigente de la comunidad no se le llama «presidente» sino **líder**. Su nombre es **Anselmo**.
 - El emprendedor de Silicon Valley «se puede llamar» **Erik**. El autor lo formuló como posibilidad; usarlo mientras no diga otra cosa.
 - La mujer que sirve la comida y la niña (hija de Anselmo) no necesitan nombre.
-- El muchacho de la lliclla «puede ser» hijo de Anselmo. Lleva hierbas para su mamá, que está enferma (corrección del 15 de noviembre).
+- El muchacho de la lliclla **no** es hijo de Anselmo. El autor lo admitió primero como posibilidad y lo descartó después, el mismo día. Lleva hierbas para su mamá, que está enferma (corrección del 15 de noviembre).
 - El agua de la comunidad viene de una **laguna sagrada**.
 - La ironía que Erik piensa mientras sostiene el tubo: se está mudando para estar a salvo del agua y está reparando un problema de agua, que viene de una laguna sagrada, en el lugar donde debería estar a salvo.
 - «Aquí dicen que usted está loco» se conserva. Puede nacer de algo que Anselmo habla en quechua con el muchacho; cuando Erik pide la traducción, Anselmo le dice eso.
 - Erik aprendió su español con Duolingo (corrección del 15 de noviembre).
 - El habla de los comuneros en esa escena («jefe», «doctor», «harto», diminutivos, la deferencia tímida de «usted sabe más que nosotros») queda aceptada.
 
-Abierto, sin resolver: quién es la mamá enferma del muchacho respecto de la mujer que sirve la comida y de «su mujer» en la prolongación propuesta por Fable; nombre del muchacho; cómo trata la comunidad a la laguna.
+- En el plato que le sirven a Erik va «choclo», no «maíz», con una aclaración de lo que significa en el Perú; el plato es «enlozado».
+- **Carácter de Anselmo**, en palabras del autor: podría calcular, pero siempre dentro de sus limitaciones de inocencia, una especie de inocencia que ha tenido que ir corrompiéndose con el tiempo para no ser castigado por el mundo exterior. Y además de inocencia, ignorancia.
+
+Abierto, sin resolver: si la mujer que sirve la comida es la esposa de Anselmo; nombre del muchacho; cómo trata la comunidad a la laguna; qué episodio concreto corrompió la inocencia de Anselmo (Fable propuso uno en la prolongación de la escena; no es canon).

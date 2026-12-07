@@ -1,6 +1,6 @@
 # Llegada a la comunidad — revisión de Fable (intervención 2/10), con correcciones y precisiones del autor
 
-Estado: revisión completa del borrador `01-llegada-empresario-chatgpt.md`, sobre la escena solicitada por el autor. Borrador de trabajo, no capítulo aprobado. Primera versión: 14 de noviembre de 2026. Esta versión incorpora las correcciones que el autor dictó el 15 de noviembre de 2026 y sus precisiones del 7 de diciembre de 2026 (listas al final): el líder de la comunidad se llama Anselmo, el empresario se puede llamar Erik, la mujer y la niña no llevan nombre. Participante: Fable 5.2 (sesión de Claude Code).
+Estado: revisión completa del borrador `01-llegada-empresario-chatgpt.md`, sobre la escena solicitada por el autor. Borrador de trabajo, no capítulo aprobado. Primera versión: 14 de noviembre de 2026. Esta versión incorpora las correcciones que el autor dictó el 15 de noviembre de 2026 y sus precisiones del 7 de diciembre de 2026 (listas al final): el líder de la comunidad se llama Anselmo, el empresario se puede llamar Erik, la mujer y la niña no llevan nombre, el muchacho no es hijo de Anselmo, y la prolongación se reescribió según la dirección del autor sobre Anselmo. Participante: Fable 5.2 (sesión de Claude Code).
 
 ## Escena
 
@@ -10,13 +10,13 @@ El abogado había salido a buscar a Anselmo, el líder de la comunidad. En la pa
 
 —Gracias, estoy esperando —dijo Erik.
 
-La mujer se sintió confundida y avergonzada. Para no cometer un error con el invitado, le arregló un plato con cariño: unas papas, un poco de queso derretido, medio maíz hervido con anís. Lo sirvió en un plato de metal aporcelanado, blanco, y se lo colocó encima de las piernas. El hombre no tenía idea ni siquiera de cómo comenzar a comer aquello.
+La mujer se sintió confundida y avergonzada. Para no cometer un error con el invitado, le arregló un plato con cariño: unas papas, un poco de queso derretido, medio choclo hervido con anís. Erik lo habría llamado maíz. En el Perú se le dice choclo a la mazorca tierna, de granos grandes y blancos, que se come recién hervida y casi siempre con queso. Lo sirvió en un plato de metal enlozado, blanco, y se lo colocó encima de las piernas. El hombre no tenía idea ni siquiera de cómo comenzar a comer aquello.
 
 Revisó el teléfono. El último mensaje de su equipo traía un archivo y una sola línea: no aprobar ninguna modificación de la cota mínima. Amplió el mapa. La mancha azul cubría ahora un tramo de costa que en el informe anterior estaba seco.
 
 Llegó un muchacho con una lliclla a la espalda, cargada con papas de la cosecha para que el invitado no se quedara de hambre y con algunas hierbas que había recogido para su mamá, que estaba enferma. Detrás venía el abogado.
 
-—Mi papá está abajo —dijo el muchacho—. Se rompió el tubo.
+—Don Anselmo está abajo —dijo el muchacho—. Se rompió el tubo.
 
 —¿Qué tubo? —preguntó Erik.
 
@@ -98,7 +98,7 @@ Desde el rincón, el muchacho dijo algo en quechua. Anselmo le contestó sin vol
 
 —¿Qué dijo? —preguntó Erik.
 
-Anselmo miró a su hijo, que de pronto estaba muy ocupado con las hierbas.
+Anselmo miró al muchacho, que de pronto estaba muy ocupado con las hierbas.
 
 —Aquí dicen que usted está loco —dijo—. Disculpe.
 
@@ -118,7 +118,7 @@ Erik anotó lo de la papa, sin saber en qué columna.
 
 Anselmo le dijo algo al muchacho, que salió sin la lliclla.
 
-—Cuando vuelva mi hijo. Quiero saber si llegó el agua abajo.
+—Cuando vuelva el muchacho. Quiero saber si llegó el agua abajo.
 
 La mujer de la olla trajo dos platos más. A Erik le volvió a poner delante el suyo, que seguía sin tocar.
 
@@ -236,19 +236,23 @@ Llevaba en la comunidad dos horas y diez minutos. Dejó el teléfono boca arriba
 
 ## Prolongación: lo que el visitante no vio
 
-Sin cambios respecto a la primera versión; el autor todavía no la ha comentado. «Él» es Anselmo. Queda una tensión abierta con la mamá enferma del muchacho (ver «Por verificar»).
+Reescrita el 7 de diciembre de 2026 según la dirección del autor: Anselmo calcula, pero dentro de una inocencia que ha tenido que ir corrompiéndose para que el mundo de afuera no lo castigue, y dentro de su ignorancia. Propuesta, no canon; los cambios se explican abajo.
 
 Esa noche el agua no llegó a su casa. Era la última de la línea, y él mismo había mandado abrir el bebedero antes de que oscureciera. Su mujer puso la olla vacía en medio de la mesa y no dijo nada.
 
-El tubo se había roto donde cruza la trocha. Por ahí habían pasado tres veces, la semana anterior, las camionetas de los que vinieron a medir. Él lo sabía desde la mañana. No lo dijo en la mesa porque todavía no se hablaba de jornales, y esas cosas se dicen cuando se habla de plata.
+El tubo se había roto donde cruza la trocha. Por ahí habían pasado tres veces, la semana anterior, las camionetas de los que vinieron a medir. Anselmo lo sabía desde la mañana y no lo dijo. Años atrás lo habría dicho ahí mismo, en la zanja, y habría añadido que no era nada. Así lo dijo cuando los de la carretera tumbaron un cerco, y después firmó donde le señalaron, para que constara que no era nada. Desde entonces no decía las cosas en el momento. Tampoco había aprendido cuándo se decían.
 
-Repasó lo otro. Le había preguntado al hombre si aquello estaba pasando, y el hombre dijo que sí. Le había preguntado por aquí, y el hombre no dijo que no. Dijo que estaban altos. En las asambleas uno aprende a oír lo que la gente contesta en lugar de lo que se le preguntó.
+Sacó la cuenta en el reverso de un recibo: una abrazadera de la medida, veinte metros de tubo, el pasaje a la ciudad para ir a comprarlos. Le salió una cantidad que no se le pide a un invitado. Tachó el pasaje.
 
-Un hombre que duerme tres años en una oficina para ponerle número a las caras no compra un cerro de pasto por gusto.
+Repasó lo otro. Le había preguntado al hombre si aquello estaba pasando, y el hombre dijo que sí. Le había preguntado por aquí, y el hombre dijo que estaban altos. Anselmo había visto crecer el río en febrero y lo había visto bajar en abril. No conocía un agua que entrara y se quedara. Tampoco sabía dónde quedaban esas ciudades, ni cuántos días había de camino.
 
-Quedaban cosas para la asamblea: qué animales bajaban a venderse antes de que se acabara el pasto, y de quién eran; si la obra iba a parar para la fiesta o si este año la fiesta iba a parar por la obra; quién bajaba al viejo hasta la posta si amanecía igual, y con qué gasolina. A eso tenía que sumar una pregunta que todavía no sabía cómo hacer sin que se rieran: qué había que tener guardado, y cuánto, si los de abajo empezaban a subir.
+Lo que sí sabía era que el hombre había pagado el cerro de pasto sin regatear. Los de la carretera tampoco habían regateado.
 
-Su hija se había dormido sobre el cuaderno. La división estaba bien. El lápiz era del hombre. Lo puso encima del plano, para acordarse.
+No supo qué hacer con eso y lo dejó para la asamblea. Ya había cosas para la asamblea: qué animales bajaban a venderse antes de que se acabara el pasto, y de quién eran; si la obra iba a parar para la fiesta o si este año la fiesta iba a parar por la obra; quién bajaba al viejo hasta la posta si amanecía igual, y con qué gasolina. A eso tenía que sumar una pregunta que no sabía cómo hacer sin asustar a nadie: si el agua de esas ciudades podía subir hasta la laguna.
+
+Pensó en preguntárselo al hombre, que sabía más. Después pensó que al hombre a lo mejor no le convenía contestar. Le dio vergüenza pensarlo de alguien que había comido en su mesa.
+
+Su hija se había dormido sobre el cuaderno. La división estaba bien. El lápiz era del hombre. Lo puso encima del plano, para acordarse de devolverlo.
 
 ## Correcciones del autor incorporadas (15 de noviembre de 2026)
 
@@ -264,7 +268,7 @@ Su hija se había dormido sobre el cuaderno. La división estaba bien. El lápiz
 - La app se explica como pidió el autor: «Hice una aplicación para celulares» / «¿Y para qué es?» / «Es para saber si a las mujeres les gustas»; se ríen los dos, y el empresario recuerda la definición seria y lo ridícula que sonaría allí.
 - El resto del diálogo conserva las ideas y se reescribió para que suene menos frío.
 
-Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá cocido»), «corría» (llegó «corriente») y «plato de metal aporcelanado, blanco» (llegó «aporcelanato con algo de color blanco»).
+Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá cocido») y «corría» (llegó «corriente»).
 
 ## Precisiones del autor incorporadas (7 de diciembre de 2026)
 
@@ -273,25 +277,38 @@ Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá coc
 - Al dirigente no se le llama «presidente» sino «líder». Su nombre es Anselmo.
 - El empresario se puede llamar Erik. El narrador lo nombra así; la frase del agua helada conserva «del empresario» porque es dictado literal del autor.
 - La mujer y la niña no necesitan nombre.
-- El muchacho es hijo de Anselmo: «Mi papá está abajo», «Cuando vuelva mi hijo».
+- El muchacho **no** es hijo de Anselmo. El autor lo consideró primero como posibilidad y después lo descartó, el mismo día, para no enredar a la mamá enferma con la esposa de Anselmo. La mamá enferma es de otra casa.
+- «Choclo» en lugar de «maíz», con una aclaración de lo que significa en el Perú.
+- «Enlozado» en lugar de «aporcelanado», por ser el uso más común.
+- Anselmo puede calcular, pero siempre dentro de sus limitaciones de inocencia: una inocencia que ha tenido que ir corrompiéndose con el tiempo para no ser castigado por el mundo exterior. Y además de inocencia, ignorancia. La prolongación se reescribió con esa dirección.
 - El habla de los comuneros («jefe», «doctor», «harto», diminutivos) queda aceptada por el autor.
 
 ## Detalles de ejecución propuestos; no son canon
 
 - Quién nombra la laguna: el abogado contesta el «¿Qué tubo?» con «El del agua. Baja de una laguna que tienen arriba. Para ellos es sagrada». El autor fijó que el agua viene de una laguna sagrada; que lo diga el abogado, y con ese «para ellos», es propuesta.
 - El cruce en quechua no se transcribe ni se traduce: el lector, como Erik, solo tiene la versión de Anselmo. Queda abierto si tradujo fielmente o suavizó.
+- El muchacho anuncia «Don Anselmo está abajo»; así el nombre se oye una vez dentro de la escena.
+- La aclaración del choclo va en boca del narrador, apoyada en Erik: «Erik lo habría llamado maíz. En el Perú se le dice choclo a la mazorca tierna, de granos grandes y blancos, que se come recién hervida y casi siempre con queso». Se escribe «enlozado», con zeta, porque viene de «loza».
 - Para que el muchacho esté en el cuarto durante el plano, descarga allí la lliclla (papas a un lado, hierbas aparte) y Anselmo lo manda después a ver si llegó el agua abajo. Por eso ya no se toma la foto con la lliclla a la espalda.
 - Continuidad del plato: Erik lo deja sin tocar al salir, la mujer se lo vuelve a servir en la mesa y él aprende a comer mirando a Anselmo pelar la papa.
 - Anselmo trata a Erik de «jefe» y al abogado de «doctor»; a su hija, de «hijita». Diminutivos («ratito», «poquito», «enterito») y «harto trabajo».
 - El hueco que el autor dejó en «recuerda que es para…» se llenó con su propia definición de la app.
 - Réplicas añadidas: «Sírvase, sírvase», «¿Y cómo sabe?», «Harto trabajo», «¡Más que yo!», «¿Está pasando de verdad?».
 - Se quitó «en once semanas» del aprendizaje del idioma.
-- Siguen de la primera versión: Erik sostiene el tubo y el arreglo lo resuelve otro con cámara de llanta; la demostración de la app con el muchacho, Anselmo y el perro; el final con la pregunta del refugio sin contestar; y todo lo de la prolongación.
+- Siguen de la primera versión: Erik sostiene el tubo y el arreglo lo resuelve otro con cámara de llanta; la demostración de la app con el muchacho, Anselmo y el perro; y el final con la pregunta del refugio sin contestar.
+
+### Qué cambió en la prolongación
+
+- Antes Anselmo callaba lo de las camionetas por táctica («esas cosas se dicen cuando se habla de plata»). Ahora calla porque una vez lo castigaron por hablar a tiempo, y todavía no sabe cuándo se dicen las cosas.
+- Antes deducía de las respuestas de Erik que el agua iba a llegar. Ahora no puede deducirlo: solo conoce un río que crece y baja, y no sabe dónde quedan esas ciudades. Lo único que le hace ruido es que el hombre no regateó.
+- Se quitaron dos frases que lo hacían sonar sabio: «En las asambleas uno aprende a oír lo que la gente contesta en lugar de lo que se le preguntó» y «Un hombre que duerme tres años en una oficina para ponerle número a las caras no compra un cerro de pasto por gusto».
+- Su pregunta para la asamblea ya no es qué guardar si los de abajo suben, sino si el agua de las ciudades puede subir hasta la laguna.
+- Inventado para esta versión, a confirmar o descartar: el episodio de «los de la carretera» que tumbaron un cerco y le hicieron firmar que no era nada; la cuenta en el reverso de un recibo con el pasaje tachado; la vergüenza por desconfiar de quien comió en su mesa.
 
 ## Por verificar con el autor
 
-- La mamá enferma del muchacho. Si él es hijo de Anselmo, lo natural es que la enferma sea la esposa de Anselmo. Pero la prolongación dice «Su mujer puso la olla vacía en medio de la mesa», y la mujer que sirve en la escena no parece enferma. Opciones: la mujer de la olla es otra comunera (una hermana, una vecina) y la esposa está en cama; o la esposa enferma sigue cocinando; o se quita «su mujer» de la prolongación. No se ha resuelto.
-- Si el Anselmo de la prolongación, que calcula y calla, es el mismo hombre tímido de la mesa o hay que reescribirlo.
-- Si conviene que el nombre «Erik» o «Anselmo» se diga en voz alta dentro de la escena. Por ahora solo los usa el narrador; Anselmo le dice «jefe».
-- «Maíz» o «choclo»; «plato aporcelanado» o «enlozado».
-- Por verificar fuera de la novela: funcionamiento real de una comunidad campesina (cargo y elección de quien la dirige, asamblea, reparto de agua, posta), el trato que recibe una laguna considerada sagrada y si se entuba agua de ella, que la comunidad hable quechua, el límite de altura de la papa frente al pasto, y el vocabulario «carro», «camioneta», «trocha», «jornales».
+- Si este Anselmo de la prolongación es el que tenías en mente, y si el episodio de «los de la carretera» sirve como la vez en que el mundo de afuera lo castigó o prefieres otro.
+- Si la pregunta sobre el agua que sube hasta la laguna es la ignorancia que buscas o lo deja demasiado ingenuo.
+- La mujer de la olla sería la esposa de Anselmo («su mujer» en la prolongación). No lo has confirmado.
+- Si la aclaración del choclo debe ir así, en el narrador, o en una nota aparte.
+- Por verificar fuera de la novela: que «choclo» sea la mazorca tierna de granos grandes y que se coma con queso; que «enlozado» sea más común que «aporcelanado» para esos platos; que el río crezca en febrero y baje en abril en la sierra; el funcionamiento real de una comunidad campesina (cargo y elección de quien la dirige, asamblea, reparto de agua, posta); el trato que recibe una laguna considerada sagrada y si se entuba agua de ella; que la comunidad hable quechua; el límite de altura de la papa frente al pasto; y el vocabulario «carro», «camioneta», «trocha», «jornales».
