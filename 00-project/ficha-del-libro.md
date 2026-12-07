@@ -17,6 +17,7 @@ El registro completo de lo confirmado está en [canon-confirmado.md](canon-confi
 - Personajes: [reparto](../02-characters/reparto.md), [línea Perú](../02-characters/linea-peru.md), [línea Río](../02-characters/linea-rio.md), [línea futuro](../02-characters/linea-futuro.md).
 - Escenarios: [escenarios](../01-world/escenarios.md).
 - Estructura: [estructura del libro](../03-outline/estructura-del-libro.md).
+- Material del autor: [imágenes y poema](imagenes-y-poema-del-autor.md), con su poema, los cuadros que vio en una exposición y propuestas de uso sin aprobar.
 
 ## Identidad
 
