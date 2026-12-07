@@ -127,7 +127,7 @@ La dirección y los personajes anteriores se conservan como material de taller; 
 - Conservar literalmente la magnitud verbal del autor. Antes de usar cifras o cálculos, precisar la escala numérica de «billones» y distinguir patrimonio personal de valoración empresarial. No cambiarla silenciosamente.
 - El autor busca mostrar cómo alguien dedica su vida a un absurdo y obtiene con ello recursos para sobrevivir e incluso liderar.
 - Propone contrastarlo con el dirigente de la comunidad, que decide sobre vida y muerte de personas, animales y costumbres ancestrales, pero gana, vive y muere como los demás comuneros.
-- No se han fijado nombre, cargo, forma de elección, remuneración concreta ni una muerte en escena del dirigente.
+- No se han fijado forma de elección, remuneración concreta ni una muerte en escena del dirigente. Nombre y trato quedaron fijados después: ver «Precisiones del autor sobre la llegada a la comunidad (7 de diciembre de 2026)», al final de este archivo.
 
 ### Desarrollo editorial propuesto
 
@@ -160,3 +160,19 @@ La aprobación general orienta la continuación del trabajo. No convertir por el
 ## Narco: momento de la pregunta — precisión posterior del autor
 
 La secuencia de actos debe conducir a «¿Queda algo que todavía sea incapaz de hacer?» con curiosidad morbosa y un sentido de omnipoder, mientras escucha El Todopoderoso de Héctor Lavoe, que un jefe criminal mexicano —denominado «jefe de jefes» por el autor— le hizo escuchar. No es una pregunta de arrepentimiento. Desarrollar ese jefe como personaje ficticio sin asignarle identidad real. La referencia musical se integra sin reproducir la letra. El nuevo ciclo desarrolla esta secuencia y las escenas del empresario, ambos líderes, la cocinera y el niño/perro/comida: https://github.com/GiuSalas618/Punk-fiction/issues/2
+
+## Precisiones del autor sobre la llegada a la comunidad (7 de diciembre de 2026)
+
+Recibidas en la sesión de Fable, al revisar `04-manuscript/escenas-en-desarrollo/01-llegada-empresario-fable.md`.
+
+- Al dirigente de la comunidad no se le llama «presidente» sino **líder**. Su nombre es **Anselmo**.
+- El emprendedor de Silicon Valley «se puede llamar» **Erik**. El autor lo formuló como posibilidad; usarlo mientras no diga otra cosa.
+- La mujer que sirve la comida y la niña (hija de Anselmo) no necesitan nombre.
+- El muchacho de la lliclla «puede ser» hijo de Anselmo. Lleva hierbas para su mamá, que está enferma (corrección del 15 de noviembre).
+- El agua de la comunidad viene de una **laguna sagrada**.
+- La ironía que Erik piensa mientras sostiene el tubo: se está mudando para estar a salvo del agua y está reparando un problema de agua, que viene de una laguna sagrada, en el lugar donde debería estar a salvo.
+- «Aquí dicen que usted está loco» se conserva. Puede nacer de algo que Anselmo habla en quechua con el muchacho; cuando Erik pide la traducción, Anselmo le dice eso.
+- Erik aprendió su español con Duolingo (corrección del 15 de noviembre).
+- El habla de los comuneros en esa escena («jefe», «doctor», «harto», diminutivos, la deferencia tímida de «usted sabe más que nosotros») queda aceptada.
+
+Abierto, sin resolver: quién es la mamá enferma del muchacho respecto de la mujer que sirve la comida y de «su mujer» en la prolongación propuesta por Fable; nombre del muchacho; cómo trata la comunidad a la laguna.
