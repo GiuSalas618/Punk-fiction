@@ -177,5 +177,9 @@ Recibidas en la sesión de Fable, al revisar `04-manuscript/escenas-en-desarroll
 
 - En el plato que le sirven a Erik va «choclo», no «maíz», con una aclaración de lo que significa en el Perú; el plato es «enlozado».
 - **Carácter de Anselmo**, en palabras del autor: podría calcular, pero siempre dentro de sus limitaciones de inocencia, una especie de inocencia que ha tenido que ir corrompiéndose con el tiempo para no ser castigado por el mundo exterior. Y además de inocencia, ignorancia.
+- **Qué ignorancia**, precisada después por el autor: no entender los contratos, no ser tan consciente del valor económico de los recursos de la comunidad, no ser manipulador al tratar con la gente, «esas cosas».
+- **El castigo**: el autor acepta el episodio propuesto por Fable de «los de la carretera» (tumbaron un cerco y Anselmo firmó donde le señalaron, para que constara que no era nada) como la vez en que el mundo de afuera lo castigó.
+- **La mujer de la olla** podría ser la esposa de Anselmo.
+- **Sensación de comunidad**: el autor quiere que el lector tenga la sensación de familiaridad y comunidad que se siente cuando uno visita un pueblo andino. Debe sentirse en la novela siempre que se hable de la comunidad de Anselmo o de la vida de sus pobladores.
 
-Abierto, sin resolver: si la mujer que sirve la comida es la esposa de Anselmo; nombre del muchacho; cómo trata la comunidad a la laguna; qué episodio concreto corrompió la inocencia de Anselmo (Fable propuso uno en la prolongación de la escena; no es canon).
+Abierto, sin resolver: nombre del muchacho; cómo trata la comunidad a la laguna; qué vendió exactamente la comunidad y qué compró Erik al Estado o a terceros.
