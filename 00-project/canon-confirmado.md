@@ -41,6 +41,7 @@ Pendientes sobre estos textos:
 - Nadie sabe cuánto tiempo pasó desde la inundación. La mujer que encuentra el cráneo calcula unos quinientos años y se pregunta si serían mil, dos mil o más. La premisa de unos mil años orienta al autor, no a los personajes. (mundo)
 - Los cariocas bromeaban con que vivían en «Mar de Janeiro». Décadas después la ciudad oficializó «Mar de Janeiro do Cristo». (mundo)
 - En la etapa descrita, el Cristo es lo único de la ciudad que sobresale del agua. Al atardecer los habitantes emergen para contemplarlo. (mundo)
+- El Cristo no es el punto más alto del Río real. Al autor no le importa: lo que importa es que es el más simbólico. (ruinas)
 - La propiedad es más fluida, grupal y universal. (mundo)
 - La especie empieza a experimentar el amor universal como unidad entre todos los seres. Imágenes del autor: la mano sentida como extensión del propio ser; todos los seres como hilos de una misma red. El autor no ha establecido telepatía ni mente única; no asumirlas. (mundo)
 - La transformación es gradual y unos llegan antes que otros. Esa diferencia de ritmos genera el drama. (mundo)
@@ -74,6 +75,7 @@ Pendientes sobre estos textos:
 - Cuatro figuras propuestas por el autor: un traficante cruel de una favela; un niño pobre de once años que quiere ser millonario y conversa con quienes considera exitosos mientras les limpia el carro; un heredero generoso con otros y cruel con su familia; una mujer adulta de clase media, cocinera en un restaurante de Copacabana, que ejerce la prostitución para complementar su salario. (ruinas)
 - Cocinera: su desgaste más profundo es la repetición de historias, mentiras, fantasías y decepciones. (ruinas)
 - Traficante: se inspira en la crueldad de bandas mexicanas para importar violencia y terror, incluidas prácticas canibalísticas. El autor pide violencia gráfica. Llega a su pregunta con curiosidad morbosa y sentido de omnipoder, mientras escucha *El Todopoderoso*, de Héctor Lavoe, que le hizo escuchar un jefe criminal mexicano al que el autor llama «jefe de jefes». No es una pregunta de arrepentimiento. El jefe es ficticio. La canción se nombra sin copiar letra. (ruinas, ciclo)
+- El apodo «jefe de jefes» se mantiene aunque esté ligado a capos reales. (ruinas)
 - El niño de Río y el niño del perro son dos personajes distintos. (ruinas)
 - En el bar se quejan de Trump, Lula y Bolsonaro, del Botafogo y de la selección, y hablan de IA con seguridad. (memorias)
 
@@ -88,6 +90,7 @@ Pendientes sobre estos textos:
 - Carácter de Anselmo: puede calcular, pero dentro de una inocencia que ha tenido que ir corrompiéndose para no ser castigado por el mundo exterior. Y además, ignorancia: no entiende los contratos, no es tan consciente del valor económico de los recursos de la comunidad y no es manipulador al tratar con la gente. (ruinas)
 - El castigo: «los de la carretera» tumbaron un cerco y Anselmo firmó donde le señalaron, para que constara que no era nada. (ruinas)
 - La mujer de la olla podría ser la esposa de Anselmo. Ella y la niña no llevan nombre. El muchacho de la lliclla no es hijo de Anselmo; lleva hierbas para su mamá, que está enferma. Que la niña sea hija de Anselmo viene del borrador; el autor no lo ha objetado. (ruinas, llegada)
+- La lliclla la usan también los hombres. El queso derretido se queda: se derrite en pachamanca, pastel de papas, rocoto relleno y huatias. A la altura donde termina la papa no se cosecha choclo; tal vez la comunidad hizo trueque. En el valle de San Fernando existen spas para servir a los ricos, aunque no tenga esa fama. (ruinas)
 - El agua de la comunidad viene de una laguna sagrada. (ruinas)
 - Erik aprendió español con Duolingo. (llegada)
 - El lector debe sentir la familiaridad y la comunidad que se sienten al visitar un pueblo andino, siempre que se hable de la comunidad de Anselmo. (ruinas)

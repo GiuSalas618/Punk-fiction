@@ -63,26 +63,26 @@ No se corrigieron porque tocan canon o texto dictado por el autor. Van por orden
 8. **En el futuro la montaña pierde a sus habitantes.** Si solo quedan descendientes de compradores, el libro dice que los andinos desaparecieron.
 9. **«Primitiva», «espiritualizado», «milenios».** Junto a una comunidad descrita como «simple», pueden leerse como un juicio sobre lo indígena.
 10. **Río: los pobres cargan con el delito, el sexo o la lección.** La favela solo tiene al traficante.
-11. **«Jefe de jefes»** es el título de un corrido célebre y un apodo ligado a capos reales. Atribuir el canibalismo a «bandas mexicanas» en general señala a un país; mejor un grupo inventado.
+11. **«Jefe de jefes»** es el título de un corrido célebre y un apodo ligado a capos reales. Atribuir el canibalismo a «bandas mexicanas» en general señala a un país; mejor un grupo inventado. **Respuesta del autor (7 de diciembre):** «¿y cuál sería el problema?». Fable coincide en que el apodo no es problema; ver «Respuestas del autor» más abajo. La segunda mitad de la objeción sigue sin contestar.
 
 ## Hechos por verificar
 
 | Tema | Lo que dice la revisión | Seguridad |
 | --- | --- | --- |
-| El Cristo como único punto emergido | En Río hay cerros más altos que el Corcovado, y el deshielo total sube el mar unas decenas de metros, no setecientos. Hace falta otra causa del agua o admitir otras cumbres | Alta en las alturas |
+| El Cristo como único punto emergido | En Río hay cerros más altos que el Corcovado, y el deshielo total sube el mar unas decenas de metros, no setecientos. Hace falta otra causa del agua o admitir otras cumbres. **Resuelto por el autor:** no importa; lo que importa es que es el más simbólico | Alta en las alturas |
 | El cráneo | Al descubierto en agua tropical dura décadas o pocos siglos. Enterrado en sedimento puede durar mucho más | Media |
 | Tierras comunales | Disponer de ellas exige acuerdo de la asamblea por mayoría calificada. Anselmo no puede vender ni ceder paso solo. Falta decidir a quién compra Erik | Alta |
 | Dirigente | Los comuneros dicen «el presidente» o «la autoridad». «Líder» es palabra de fuera; sirve en el narrador | Alta |
 | «Decide sobre vida y muerte» | En una comunidad decide la asamblea. Vale como figura del autor, no como dato | Alta |
 | Agua | El agua es del Estado y no se compra. El agua potable rural la suele gestionar una junta, y las averías se arreglan en faena. Se capta más de manantiales que de lagunas | Alta en la ley; media en la práctica |
 | Laguna sagrada | Verosímil: reciben ofrendas y tocarlas exige permiso | Media |
-| Lliclla | Es prenda de mujer. El bulto a la espalda se llama quepi. Si se queda, puede ser la de su mamá | Media |
-| Choclo | La definición es correcta. Hervirlo con anís es práctica real. En la sierra se sirve con queso fresco en tajada, no derretido. A la altura donde termina la papa no se cosecha choclo | Media-alta |
+| Lliclla | Es prenda de mujer. El bulto a la espalda se llama quepi. Si se queda, puede ser la de su mamá. **Resuelto por el autor:** los hombres también la usan; se queda | Media |
+| Choclo | La definición es correcta. Hervirlo con anís es práctica real. En la sierra se sirve con queso fresco en tajada, no derretido. A la altura donde termina la papa no se cosecha choclo. **Resuelto por el autor:** el queso se derrite en pachamanca, pastel de papas, rocoto relleno y huatias, y se queda; lo del choclo es verdad y se ajustó con un trueque | Media-alta |
 | Enlozado | Correcto y corriente en el Perú; también se dice «plato de fierro» | Media-alta |
 | Menta | La planta mentolada de casa en la sierra es la muña | Alta |
 | «Cámara de llanta» | Se entiende; lo corriente es «jebe» | Media-alta |
 | «Jefe», «doctor» | Verosímiles; «doctor» para el abogado es exacto | Alta |
-| Valle de San Fernando | Suburbio de Los Ángeles sin fama de spas de lujo. Confirmar qué lugar quiso decir el autor | Alta |
+| Valle de San Fernando | Suburbio de Los Ángeles sin fama de spas de lujo. Confirmar qué lugar quiso decir el autor. **Resuelto por el autor:** es ese lugar; no tiene la fama, pero existen varios de esos spas para servir a los ricos | Alta |
 | «Billones» | En español un billón es un millón de millones | Alta |
 | *El Todopoderoso* | Abre *La Voz* (Fania, 1975), de Héctor Lavoe. Es una canción religiosa | Alta, comprobado en la web |
 | Canibalismo | Hay acusaciones en prensa sobre grupos concretos, discutidas; no es práctica general | Media |
@@ -94,10 +94,40 @@ Fuentes que consultó la tercera lectura:
 - https://fania.com/record/la-voz
 - https://hrlibrary.law.umn.edu/research/Peru-Ley%2026505%20Ley%20de%20inversion%20en%20tierras%20de%20comunidades.pdf
 
+## Respuestas del autor (7 de diciembre de 2026)
+
+El autor contestó seis puntos de la tabla y de las objeciones. Sus respuestas mandan sobre la revisión.
+
+| Punto | Respuesta del autor | Qué se hizo |
+| --- | --- | --- |
+| El Cristo no es el punto más alto de Río | No importa: lo que importa es que es el más simbólico | Se retiró la marca de verificación en escenarios. Ningún asistente debe corregirlo con geografía |
+| La lliclla es prenda de mujer | Los hombres también la usan | Se queda |
+| Donde termina la papa no se cosecha choclo | Es verdad; ajustar lo necesario, tal vez la comunidad hizo trueque | Una frase nueva en la escena de la llegada, marcada como propuesta |
+| El queso se sirve fresco, no derretido | En pachamanca, pastel de papas, rocoto relleno y huatias se derrite | Se queda «queso derretido» |
+| El valle de San Fernando no tiene fama de spas de lujo | Existen varios de esos spas allí para servir a los ricos | Se queda |
+| «Jefe de jefes» es apodo ligado a capos reales | «¿Y cuál sería el problema?» | Se queda. Respuesta de Fable abajo |
+
+### Sobre «jefe de jefes»
+
+Comprobado en la web el 7 de diciembre de 2026:
+
+- *Jefe de jefes* es un corrido de Los Tigres del Norte, de 1997, escrito por Teodoro Bello. El compositor ha dicho que no lo escribió pensando en ningún narcotraficante.
+- La prensa atribuye el apodo a varios capos: Miguel Ángel Félix Gallardo, Amado Carrillo Fuentes y Arturo Beltrán Leyva. Al ser de varios, no señala a ninguno.
+- Según El Imparcial y Publimetro, Félix Gallardo murió el 15 de noviembre de 2026; el apodo está en las noticias.
+
+Lectura de Fable: la objeción pesaba más de lo que vale. El apodo funciona como un título del oficio, no como un nombre propio, y el encargo ya pide que el personaje sea ficticio. El único cuidado es no darle la biografía de un capo real (un cártel con nombre, fechas, capturas). El resto es ventaja: un lector que conozca el corrido oye dos canciones sobre el poder, la del apodo y *El Todopoderoso*.
+
+Fuentes:
+
+- https://www.elimparcial.com/mexico/2026/11/16/jefe-de-jefes-de-los-tigres-del-norte-cual-es-la-relacion-con-miguel-angel-felix-gallardo/
+- https://www.publimetro.com.mx/nacional/2026/11/15/felix-gallardo-jefe-de-jefes-corrido-tigres-del-norte/
+- https://www.chilango.com/ciudad/narcocorridos/
+- https://www.sdpnoticias.com/espectaculos/musica/el-jefe-de-jefes-el-corrido-de-los-tigres-del-norte-inspirado-en-miguel-angel-felix-gallardo/
+
 ## Qué preguntarle a alguien de una comunidad andina
 
 1. ¿Cómo se le dice en la comunidad a quien la dirige? ¿Un comunero le diría «jefe» a un extranjero con plata, o de otra manera?
-2. ¿Con qué carga un muchacho las papas a la espalda? ¿Usaría la lliclla de su mamá?
+2. ¿Con qué carga un muchacho las papas a la espalda? (El autor ya contestó: la lliclla la usan también los hombres.)
 3. Si se rompe el tubo del agua, ¿quién decide el orden del reparto y quién lo arregla? ¿Se toma agua de una laguna que se considera sagrada, y qué se hace antes de tocarla?
 4. ¿Se puede vender o ceder paso por tierras comunales sin asamblea? ¿Qué pasa cuando un dirigente firma solo?
 5. ¿Cómo se sirve la papa con queso y el choclo a un invitado? ¿Qué se siente si el invitado no come?

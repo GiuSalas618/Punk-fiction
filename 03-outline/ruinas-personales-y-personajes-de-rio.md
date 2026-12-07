@@ -182,4 +182,13 @@ Recibidas en la sesión de Fable, al revisar `04-manuscript/escenas-en-desarroll
 - **La mujer de la olla** podría ser la esposa de Anselmo.
 - **Sensación de comunidad**: el autor quiere que el lector tenga la sensación de familiaridad y comunidad que se siente cuando uno visita un pueblo andino. Debe sentirse en la novela siempre que se hable de la comunidad de Anselmo o de la vida de sus pobladores.
 
+### Respuestas del autor a la revisión adversarial (7 de diciembre de 2026)
+
+- El Cristo no es el punto más alto de Río. No importa: lo que importa es que es el más simbólico.
+- La lliclla es prenda de mujer, pero los hombres también la usan.
+- Es verdad que a la altura donde termina la papa no se cosecha choclo. Ajustar lo necesario; tal vez la comunidad hizo trueque.
+- En la sierra el queso se sirve fresco, pero en pachamanca, pastel de papas, rocoto relleno y huatias se derrite.
+- El valle de San Fernando no tiene fama de spas de lujo, pero existen varios de esos spas allí para servir a los ricos.
+- «Jefe de jefes» es un apodo ligado a capos reales: «¿y cuál sería el problema?». El apodo se mantiene.
+
 Abierto, sin resolver: nombre del muchacho; cómo trata la comunidad a la laguna; qué vendió exactamente la comunidad y qué compró Erik al Estado o a terceros.

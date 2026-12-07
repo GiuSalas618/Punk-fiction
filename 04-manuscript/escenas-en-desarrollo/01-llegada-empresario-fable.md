@@ -10,7 +10,7 @@ El abogado había salido a buscar a Anselmo, el líder de la comunidad. En la pa
 
 —Gracias, estoy esperando —dijo Erik.
 
-La mujer se sintió confundida y avergonzada. Para no cometer un error con el invitado, le arregló un plato con cariño: unas papas, un poco de queso derretido, medio choclo hervido con anís. Erik lo habría llamado maíz. En el Perú se le dice choclo a la mazorca tierna, de granos grandes y blancos, que se come recién hervida y casi siempre con queso. Lo sirvió en un plato de metal enlozado, blanco, y se lo colocó encima de las piernas. El hombre no tenía idea ni siquiera de cómo comenzar a comer aquello.
+La mujer se sintió confundida y avergonzada. Para no cometer un error con el invitado, le arregló un plato con cariño: unas papas, un poco de queso derretido, medio choclo hervido con anís. Erik lo habría llamado maíz. En el Perú se le dice choclo a la mazorca tierna, de granos grandes y blancos, que se come recién hervida y casi siempre con queso. A esa altura el choclo no se da. La comunidad lo conseguía en trueque, a cambio de papas, con los pueblos de más abajo. Lo sirvió en un plato de metal enlozado, blanco, y se lo colocó encima de las piernas. El hombre no tenía idea ni siquiera de cómo comenzar a comer aquello.
 
 Revisó el teléfono. El último mensaje de su equipo traía un archivo y una sola línea: no aprobar ninguna modificación de la cota mínima. Amplió el mapa. La mancha azul cubría ahora un tramo de costa que en el informe anterior estaba seco.
 
@@ -289,6 +289,11 @@ Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá coc
 - «Enlozado» en lugar de «aporcelanado», por ser el uso más común.
 - Anselmo puede calcular, pero siempre dentro de sus limitaciones de inocencia: una inocencia que ha tenido que ir corrompiéndose con el tiempo para no ser castigado por el mundo exterior. Y además de inocencia, ignorancia. La prolongación se reescribió con esa dirección.
 - El habla de los comuneros («jefe», «doctor», «harto», diminutivos) queda aceptada por el autor.
+- Respuestas del autor a la revisión adversarial, el mismo día:
+  - La lliclla se queda: es prenda de mujer, pero los hombres también la usan.
+  - El «queso derretido» se queda: en la sierra el queso se sirve fresco, pero se derrite en la pachamanca, el pastel de papas, el rocoto relleno y las huatias.
+  - El valle de San Fernando se queda: no tiene fama de spas de lujo, pero allí existen varios para servir a los ricos.
+  - Es verdad que a la altura donde termina la papa no se cosecha choclo. El autor pidió ajustar lo necesario y sugirió que tal vez la comunidad hizo trueque.
 
 ## Detalles de ejecución propuestos; no son canon
 
@@ -296,6 +301,7 @@ Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá coc
 - El cruce en quechua no se transcribe ni se traduce: el lector, como Erik, solo tiene la versión de Anselmo. Queda abierto si tradujo fielmente o suavizó.
 - El muchacho anuncia «Don Anselmo está abajo»; así el nombre se oye una vez dentro de la escena.
 - La aclaración del choclo va en boca del narrador, apoyada en Erik: «Erik lo habría llamado maíz. En el Perú se le dice choclo a la mazorca tierna, de granos grandes y blancos, que se come recién hervida y casi siempre con queso». Se escribe «enlozado», con zeta, porque viene de «loza».
+- El trueque del choclo: el autor lo dio como posibilidad («tal vez la comunidad hizo trueque»). La frase es propuesta de Fable: «A esa altura el choclo no se da. La comunidad lo conseguía en trueque, a cambio de papas, con los pueblos de más abajo». De paso, el medio choclo que la mujer le sirve al invitado deja de ser comida corriente: es algo que hubo que ir a conseguir.
 - Para que el muchacho esté en el cuarto durante el plano, descarga allí la lliclla (papas a un lado, hierbas aparte) y Anselmo lo manda después a ver si llegó el agua abajo. Por eso ya no se toma la foto con la lliclla a la espalda.
 - Continuidad del plato: Erik lo deja sin tocar al salir, la mujer se lo vuelve a servir en la mesa y él aprende a comer mirando a Anselmo pelar la papa.
 - Anselmo trata a Erik de «jefe» y al abogado de «doctor»; a su hija, de «hijita». Diminutivos («ratito», «poquito», «enterito») y «harto trabajo».
@@ -316,5 +322,5 @@ Lecturas del dictado que conviene confirmar: «papa cocida» (llegó «papá coc
 
 - Si este Anselmo de la prolongación es ya el que tenías en mente.
 - «Mi señora» como presentación de la esposa en la mesa. Dijiste que la mujer de la olla «podría ser» la esposa; quedó así.
-- Si la aclaración del choclo debe ir así, en el narrador, o en una nota aparte.
-- Por verificar fuera de la novela: que «choclo» sea la mazorca tierna de granos grandes y que se coma con queso; que «enlozado» sea más común que «aporcelanado» para esos platos; el funcionamiento real de una comunidad campesina (cargo y elección de quien la dirige, asamblea, reparto de agua, posta); el trato que recibe una laguna considerada sagrada y si se entuba agua de ella; que la comunidad hable quechua; el límite de altura de la papa frente al pasto; y el vocabulario «carro», «camioneta», «trocha», «jornales».
+- Si la aclaración del choclo debe ir así, en el narrador, o en una nota aparte. Lo mismo para la frase del trueque, que la alarga.
+- Por verificar fuera de la novela: que «enlozado» sea más común que «aporcelanado» para esos platos; el funcionamiento real de una comunidad campesina (cargo y elección de quien la dirige, asamblea, reparto de agua, posta); el trato que recibe una laguna considerada sagrada y si se entuba agua de ella; que la comunidad hable quechua; y el vocabulario «carro», «camioneta», «trocha», «jornales».

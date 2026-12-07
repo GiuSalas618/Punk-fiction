@@ -72,6 +72,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corre
 - **[Autor]** Las noticias llegan por un primo que vive en la ciudad.
 - **[Autor]** Huele a la tierra mojada de afuera y a una menta natural. No huele a caro; huele a realidad.
 - **[Autor]** Se come papa, queso derretido y choclo hervido con anís, en platos de metal enlozado.
+- **[Autor]** A la altura donde termina la papa no se cosecha choclo; tal vez la comunidad hizo trueque. **[Borrador]** En la escena lo consiguen a cambio de papas con los pueblos de más abajo.
 - **[Autor]** Se habla quechua y un español de deferencia tímida.
 - **[Borrador]** El cuarto donde reciben a Erik: una silla, una mesa, un calendario de farmacia de hace dos años, un patio con un perro echado contra la pared.
 - **[Borrador]** La zanja donde el tubo de plástico cruza la trocha. Las casas se llenan en orden y la de Anselmo es la última de la línea. Hay un bebedero para los animales.
@@ -92,7 +93,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corre
 
 ### Por verificar
 
-- **[Verificar]** Organización real de una comunidad campesina y qué exige la ley para disponer de tierras comunales; trato de una laguna sagrada y si se entuba agua de ella; altura hasta donde se cultiva papa y si a esa altura hay choclo; si un muchacho carga con lliclla; si la menta del cuarto sería muña; vocabulario local («trocha», «posta», «choclo», «enlozado», «cámara de llanta» o «jebe»). Detalle en la revisión adversarial.
+- **[Verificar]** Organización real de una comunidad campesina y qué exige la ley para disponer de tierras comunales; trato de una laguna sagrada y si se entuba agua de ella; si la menta del cuarto sería muña; vocabulario local («trocha», «posta», «choclo», «enlozado», «cámara de llanta» o «jebe»). Detalle en la revisión adversarial.
 
 ---
 
@@ -101,7 +102,8 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corre
 ### La ciudad
 
 - **[Autor]** Río sumergido. El Cristo es lo único de la ciudad que sobresale del agua.
-- **[Verificar]** En el Río real hay cerros más altos que el Corcovado, y el deshielo total del planeta no alcanza esa altura. El mundo de la novela necesita su propia causa del agua o admitir otras cumbres; decisión del autor.
+- **[Autor]** El Cristo no es el punto más alto del Río real. No importa: lo que importa es que es el más simbólico. Los asistentes no lo corrigen con geografía.
+- **[Abierto]** La causa del agua. El deshielo total del planeta no alcanza esa altura; el autor no ha dicho si la novela necesita explicarlo.
 - **[Autor]** Al atardecer los habitantes emergen para contemplarlo.
 - **[Autor]** El nombre nació como broma de los cariocas y se oficializó décadas después.
 - **[Autor]** Nadie sabe cuánto tiempo pasó desde la inundación.

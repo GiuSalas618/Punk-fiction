@@ -101,7 +101,9 @@ Secuencia de actos que conduce a la canción y a la pregunta: intervenciones 5 y
 
 - **[Autor]** Jefe criminal mexicano que le hizo escuchar *El Todopoderoso* al traficante. El autor lo llama «jefe de jefes».
 - **[Autor]** El encargo del ciclo pide construirlo como personaje ficticio, sin identidad real.
-- **[Verificar]** «Jefe de jefes» es también el título de un corrido conocido y un apodo asociado a capos reales. Decidir con el autor si el apodo se mantiene.
+- **[Autor]** El apodo se mantiene. Ante la objeción de que está ligado a capos reales, el autor preguntó cuál sería el problema.
+- Comprobado en la web: es el título de un corrido de Los Tigres del Norte (1997) y un apodo que la prensa atribuye a varios capos, no a uno solo. Detalle y fuentes en la [revisión adversarial](../05-revisions/revision-adversarial-fichas.md).
+- **[Propuesta]** Fable: el único cuidado es no darle la biografía de un capo real.
 - **[Abierto]** Cómo se conocieron, si aparece en escena o solo en el recuerdo.
 
 ---

@@ -15,7 +15,7 @@ Estado: fichas de trabajo redactadas por Fable el 7 de diciembre de 2026 y corre
 - **[Autor]** La app medía el potencial de ser deseado por el sexo opuesto según las fotografías que el usuario se tomaba durante el día.
 - **[Autor]** Aprendió español con Duolingo.
 - **[Autor]** Alguna vez le hicieron un masaje con menta en un spa para los ricos del valle de San Fernando.
-- **[Verificar]** El valle de San Fernando real es un suburbio de Los Ángeles sin fama de spas de lujo; confirmar con el autor si es el lugar que quiso decir.
+- **[Autor]** El valle de San Fernando no tiene fama de spas de lujo, pero existen varios allí para servir a los ricos. El lugar se queda.
 - **[Abierto]** Edad, aspecto, familia, de dónde viene.
 
 ### Qué hace en el libro
@@ -141,13 +141,15 @@ Observado en el borrador, con el habla aceptada por el autor:
 - **[Autor]** Consideran loco a Erik.
 - **[Autor]** Conocen el terreno; por eso él los contrata.
 - **[Borrador]** Hay asamblea, reparto de agua entre casas y animales, una posta a la que hay que bajar a los enfermos, una fiesta que la obra podría interrumpir.
-- **[Verificar]** Cómo funciona de verdad una comunidad campesina: cargo y elección de quien la dirige, asamblea, reparto y arreglo del agua. Qué trato recibe una laguna sagrada y si se entuba agua de ella. Hasta qué altura da la papa y dónde se consigue el choclo. Si un muchacho carga con lliclla. La revisión adversarial trae la lista completa y seis preguntas para alguien de una comunidad.
+- **[Verificar]** Cómo funciona de verdad una comunidad campesina: cargo y elección de quien la dirige, asamblea, reparto y arreglo del agua. Qué trato recibe una laguna sagrada y si se entuba agua de ella. La revisión adversarial trae la lista completa y seis preguntas para alguien de una comunidad.
 - **[Abierto]** Qué gesto, pago o prohibición de la propia comunidad muestra que la laguna es sagrada. En el borrador solo lo dicen el abogado y Erik.
 
 ### La esposa, la mujer de la olla
 
 - **[Autor]** Podría ser la esposa de Anselmo. No lleva nombre.
 - **[Autor]** Cuando Erik rechaza la comida se siente confundida y avergonzada, y para no cometer un error con el invitado le arregla un plato con cariño: papas, queso derretido, medio choclo hervido con anís, en un plato enlozado que le pone sobre las piernas.
+- **[Autor]** El queso derretido se queda: en la sierra se sirve fresco, pero se derrite en la pachamanca, el pastel de papas, el rocoto relleno y las huatias.
+- **[Autor]** A la altura donde termina la papa no se cosecha choclo; tal vez la comunidad hizo trueque. **[Borrador]** La escena dice que lo consiguen a cambio de papas con los pueblos de más abajo.
 - **[Borrador]** Le vuelve a servir el plato intacto: «Sírvase, sírvase». Anselmo la presenta: «Mi señora».
 
 ### La niña
@@ -158,6 +160,7 @@ Observado en el borrador, con el habla aceptada por el autor:
 ### El muchacho de la lliclla
 
 - **[Autor]** No es hijo de Anselmo. Llega con una lliclla cargada con papas de la cosecha, para que el invitado no se quede de hambre, y con hierbas para su mamá, que está enferma.
+- **[Autor]** La lliclla es prenda de mujer, pero los hombres también la usan. Se queda.
 - **[Autor]** Habla en quechua con Anselmo; de ese cruce sale «Aquí dicen que usted está loco».
 - **[Borrador]** Es el curioso: pregunta cómo sabe la app, se toma la foto, apunta el teléfono al perro.
 - **[Abierto]** Nombre. Quién es su mamá; solo se sabe que no es la esposa de Anselmo.
